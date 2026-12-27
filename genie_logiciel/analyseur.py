@@ -182,3 +182,8 @@ def analyser_code(code, langage):
             "erreurs": []            
         }
     return analyseurs[langage](code)
+
+
+
+
+
