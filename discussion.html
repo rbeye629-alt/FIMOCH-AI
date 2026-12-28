@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistant - FIMOCH AI</title>
+    <link rel="stylesheet" href="static/style copy.CSS">
+</head>
+<body>
+
+<header>
+    <div class="logo">FIMOCH <span>AI</span></div>
+    <nav><a href="/">Accueil</a></nav>
+</header>
+
+<main class="chat-container">
+    <h1>Mon assistant intelligent</h1>
+    <p>Posez vos questions en français ou en wolof.</p>
+
+    <div class="chat-box" id="chatBox">
+        <div class="message assistant">
+            Bonjour ! Comment puis-je vous aider aujourd'hui ?
+        </div>
+    </div>
+
+    <form id="chatForm" class="chat-form">
+        <input type="text" id="messageInput"
+               placeholder="Écrivez votre message..." required>
+        <button type="submit" class="btn primary">Envoyer</button>
+    </form>
+</main>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
