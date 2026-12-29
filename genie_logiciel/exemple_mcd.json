@@ -1,0 +1,50 @@
+{
+    "entites": [
+        {
+            "nom": "Client",
+            "attributs": [
+                {
+                    "nom": "id_client",
+                    "type": "INTEGER",
+                    "identifiant": true,
+                    "nullable": false
+                },
+                {
+                    "nom": "nom",
+                    "type": "VARCHAR(100)",
+                    "nullable": false
+                },
+                {
+                    "nom": "telephone",
+                    "type": "VARCHAR(50)"
+                }
+            ]
+        },
+        {
+            "nom": "COMMANDE",
+            "attributs":[
+                {
+                    "nom": "id_commande",
+                    "type": "INTEGER",
+                    "identifiant": true,
+                    "nullable": false
+                },
+                {
+                    "nom": "date_commande",
+                    "type": "DATE",
+                    "nullable": false
+                }
+            ]
+        }
+    ],
+    "associations": [
+        {
+            "nom": "PASSER",
+            "entite_a": "Client",
+            "entite_b": "COMMANDE",
+            "cardinalite_a": "0,N",
+            "cardinalite_b": "1,1",
+            "attributs": []
+        }
+    ]
+}
