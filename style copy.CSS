@@ -7,13 +7,13 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f4f6fc;
+    background: #babecb;
     color: #17213a;
     line-height: 1.6;
 }
 
 header {
-    background: #111c3b;
+    background: #b9bdc9;
     color: white;
     padding: 20px 8%;
     display: flex;
@@ -27,11 +27,23 @@ header {
 }
 
 .logo span {
-    color: #55b8ff;
+    color: #dfe5e8;
 }
-
+header a
+header a:visited,
+nav a
+nav a:visited{
+    color: #287bd1;
+    text-decoration: none;
+    margin-left: 22px;
+    font-weight: bold;
+}
+header a :hover,
+nav a:hover{
+    color: #287bd1;
+}
 nav a {
-    color: white;
+    color:#287bd1;
     text-decoration: none;
     margin-left: 22px;
 }
@@ -76,8 +88,8 @@ h1 span {
 }
 
 .secondary {
-    background: #dceaff;
-    color: #17213a;
+    background: #287bd1;
+    color: white;
 }
 
 .modules {
@@ -122,7 +134,7 @@ label {
 input {
     width: 100%;
     padding: 13px;
-    border: 1px solid #ccd3e0;
+    border: 1px solid #287bd1;
     border-radius: 7px;
     margin-bottom: 12px;
 }
@@ -170,4 +182,10 @@ footer {
     .form-container, .chat-container {
         margin: 25px 12px;
     }
+}
+img{
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
